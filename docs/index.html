@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Order extraction · Evaluation lab</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Compare a first-match parser with two frozen, blind AI passes on bilingual order notes. Inspect every claim, quote and abstention.">
+<link rel="stylesheet" href="style.css">
+<script defer src="results.js"></script>
+<script defer src="inspector.js"></script>
+</head>
+<body>
+<main>
+<header><strong>EH <b>/</b> EVALUATION LAB</strong><a href="https://github.com/ErickHdez616/pruebas-de-extraccion" rel="noreferrer">Source, setup and tests ↗</a></header>
+<div class="top"><div><h1>Is this order reliable?</h1>
+<p>Compare two extraction methods on synthetic English and Spanish requests.</p></div>
+<div class="switch" aria-label="Test set" role="group"><button aria-pressed="false" id="mainSet">Core · 48</button><button aria-pressed="true" id="hardSet">Challenge · 24</button></div></div>
+<section class="scores" id="scores" aria-label="Evaluation summary"></section>
+<div class="workspace">
+<aside>
+<div class="hrow"><h2>Inspect a record</h2><span id="counter"></span></div>
+<label>Which cases?
+<select id="records"><option value="diff">Different results</option><option value="all">All records</option><option value="null">At least one expected blank</option><option value="money">Incorrect baseline total</option></select>
+</label>
+<div id="docList"></div>
+<p>Choose a record to see the literal evidence. The model output was saved before scoring.</p>
+</aside>
+<article aria-labelledby="sample">
+<h2 id="sample"></h2>
+<blockquote id="quote"></blockquote>
+<div class="tablebox">
+<table><thead><tr><th>Field</th><th>Reference</th><th>First match</th><th>AI pass</th></tr></thead>
+<tbody id="cells"></tbody></table></div>
+<p id="readout" role="status"></p>
+</article>
+</div>
+<section class="faults">
+<div><h2>What happens if one field changes?</h2>
+<p>These faults were injected separately. A false claim blocks the run. A single omission can pass the aggregate threshold and still needs review.</p></div>
+<div><strong id="unsafe"></strong><small>False claims blocked</small></div>
+<div><strong id="missing"></strong><small>Omissions blocked</small></div>
+</section>
+<footer>Static replay · No uploads or network calls for inference. Synthetic labels and inputs were AI-assisted. These results cannot predict production accuracy.</footer>
+</main>
+</body></html>

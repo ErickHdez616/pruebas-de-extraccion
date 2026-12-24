@@ -1,0 +1,593 @@
+[
+  {
+    "id": "D01",
+    "units": {
+      "value": 24,
+      "quote": "24 piezas"
+    },
+    "totalCents": {
+      "value": 125050,
+      "quote": "Total final MXN 1,250.50"
+    },
+    "delivery": {
+      "value": "2027-01-18",
+      "quote": "Entrega confirmada el 18/01/2027"
+    }
+  },
+  {
+    "id": "D02",
+    "units": {
+      "value": 8,
+      "quote": "Order for 8 units"
+    },
+    "totalCents": {
+      "value": 31500,
+      "quote": "Grand total MXN 315.00"
+    },
+    "delivery": {
+      "value": "2027-02-04",
+      "quote": "Confirmed delivery 2027-02-04"
+    }
+  },
+  {
+    "id": "D03",
+    "units": {
+      "value": 60,
+      "quote": "60 unidades para mostrador"
+    },
+    "totalCents": {
+      "value": 340000,
+      "quote": "Total MXN 3400"
+    },
+    "delivery": {
+      "value": "2027-03-11",
+      "quote": "Fecha de entrega 2027-03-11"
+    }
+  },
+  {
+    "id": "D04",
+    "units": {
+      "value": 2,
+      "quote": "Se piden 2 piezas"
+    },
+    "totalCents": {
+      "value": 8540,
+      "quote": "total de 85.40 MXN"
+    },
+    "delivery": {
+      "value": "2027-01-31",
+      "quote": "Entrega el 31/01/2027"
+    }
+  },
+  {
+    "id": "D05",
+    "units": {
+      "value": 12,
+      "quote": "12 boxes"
+    },
+    "totalCents": {
+      "value": 0,
+      "quote": "Total payable MXN 0.00"
+    },
+    "delivery": {
+      "value": "2027-06-09",
+      "quote": "Delivery on 2027-06-09"
+    }
+  },
+  {
+    "id": "D06",
+    "units": {
+      "value": 46,
+      "quote": "Cantidad 46 unidades"
+    },
+    "totalCents": {
+      "value": 710990,
+      "quote": "Total acordado MXN 7,109.90"
+    },
+    "delivery": {
+      "value": "2027-05-02",
+      "quote": "Entrega el 02/05/2027"
+    }
+  },
+  {
+    "id": "D07",
+    "units": {
+      "value": 100,
+      "quote": "Son 100 cajas"
+    },
+    "totalCents": {
+      "value": 1000000,
+      "quote": "Importe total MXN 10,000"
+    },
+    "delivery": {
+      "value": "2027-02-08",
+      "quote": "Entregar el 8/2/2027"
+    }
+  },
+  {
+    "id": "D08",
+    "units": {
+      "value": 1,
+      "quote": "for 1 unit"
+    },
+    "totalCents": {
+      "value": 95050,
+      "quote": "Total MXN 950.5"
+    },
+    "delivery": {
+      "value": "2027-01-01",
+      "quote": "Delivery confirmed for 2027-01-01"
+    }
+  },
+  {
+    "id": "D09",
+    "units": {
+      "value": 75,
+      "quote": "Cliente pide 75 piezas"
+    },
+    "totalCents": null,
+    "delivery": null
+  },
+  {
+    "id": "D10",
+    "units": null,
+    "totalCents": {
+      "value": 54000,
+      "quote": "Total MXN 540.00"
+    },
+    "delivery": null
+  },
+  {
+    "id": "D11",
+    "units": null,
+    "totalCents": null,
+    "delivery": {
+      "value": "2027-02-01",
+      "quote": "Entrega el 2027-02-01"
+    }
+  },
+  {
+    "id": "D12",
+    "units": {
+      "value": 10,
+      "quote": "Se requieren 10 paquetes"
+    },
+    "totalCents": null,
+    "delivery": null
+  },
+  {
+    "id": "D13",
+    "units": null,
+    "totalCents": null,
+    "delivery": null
+  },
+  {
+    "id": "D14",
+    "units": null,
+    "totalCents": {
+      "value": 29999,
+      "quote": "Total acordado MXN 299.99"
+    },
+    "delivery": {
+      "value": "2027-02-14",
+      "quote": "Entrega confirmada 14/02/2027"
+    }
+  },
+  {
+    "id": "D15",
+    "units": {
+      "value": 3,
+      "quote": "3 cajas"
+    },
+    "totalCents": null,
+    "delivery": {
+      "value": "2027-05-09",
+      "quote": "Entrega para el 09/05/2027"
+    }
+  },
+  {
+    "id": "D16",
+    "units": {
+      "value": 15,
+      "quote": "15 units approved"
+    },
+    "totalCents": null,
+    "delivery": null
+  },
+  {
+    "id": "D17",
+    "units": {
+      "value": 11,
+      "quote": "Corrección final a 11 piezas"
+    },
+    "totalCents": {
+      "value": 65000,
+      "quote": "El total ahora es MXN 650"
+    },
+    "delivery": {
+      "value": "2027-01-14",
+      "quote": "Entrega el 2027-01-14"
+    }
+  },
+  {
+    "id": "D18",
+    "units": {
+      "value": 4,
+      "quote": "Keep 4 units"
+    },
+    "totalCents": {
+      "value": 31875,
+      "quote": "Correct total MXN 318.75"
+    },
+    "delivery": {
+      "value": "2027-04-15",
+      "quote": "delivery 2027-04-15"
+    }
+  },
+  {
+    "id": "D19",
+    "units": {
+      "value": 15,
+      "quote": "15 cajas"
+    },
+    "totalCents": {
+      "value": 45800,
+      "quote": "Total MXN 458"
+    },
+    "delivery": {
+      "value": "2027-02-05",
+      "quote": "entrega firme 05/02/2027"
+    }
+  },
+  {
+    "id": "D20",
+    "units": {
+      "value": 65,
+      "quote": "Quedaron 65 unidades"
+    },
+    "totalCents": {
+      "value": 89000,
+      "quote": "con total MXN 890"
+    },
+    "delivery": null
+  },
+  {
+    "id": "D21",
+    "units": {
+      "value": 7,
+      "quote": "Now 7 boxes"
+    },
+    "totalCents": null,
+    "delivery": {
+      "value": "2027-05-26",
+      "quote": "New delivery on 2027-05-26"
+    }
+  },
+  {
+    "id": "D22",
+    "units": {
+      "value": 12,
+      "quote": "Confirmación posterior. 12 piezas"
+    },
+    "totalCents": {
+      "value": 76000,
+      "quote": "Confirmación posterior. 12 piezas, total MXN 760"
+    },
+    "delivery": {
+      "value": "2027-02-17",
+      "quote": "Entrega el 17/02/2027"
+    }
+  },
+  {
+    "id": "D23",
+    "units": null,
+    "totalCents": null,
+    "delivery": null
+  },
+  {
+    "id": "D24",
+    "units": {
+      "value": 6,
+      "quote": "para 6 piezas"
+    },
+    "totalCents": null,
+    "delivery": {
+      "value": "2027-06-22",
+      "quote": "Entrega el 22/06/2027"
+    }
+  },
+  {
+    "id": "D25",
+    "units": null,
+    "totalCents": null,
+    "delivery": null
+  },
+  {
+    "id": "D26",
+    "units": {
+      "value": 8,
+      "quote": "Requested 8 units"
+    },
+    "totalCents": {
+      "value": 57000,
+      "quote": "Total MXN 570"
+    },
+    "delivery": null
+  },
+  {
+    "id": "D27",
+    "units": {
+      "value": 20,
+      "quote": "20 unidades"
+    },
+    "totalCents": null,
+    "delivery": null
+  },
+  {
+    "id": "D28",
+    "units": null,
+    "totalCents": null,
+    "delivery": {
+      "value": "2027-01-21",
+      "quote": "Entrega confirmada para el 21/01/2027"
+    }
+  },
+  {
+    "id": "D29",
+    "units": {
+      "value": 2,
+      "quote": "We need 2 boxes"
+    },
+    "totalCents": null,
+    "delivery": null
+  },
+  {
+    "id": "D30",
+    "units": null,
+    "totalCents": {
+      "value": 56750,
+      "quote": "Total MXN 567.50"
+    },
+    "delivery": null
+  },
+  {
+    "id": "D31",
+    "units": {
+      "value": 11,
+      "quote": "Order for 11 units"
+    },
+    "totalCents": null,
+    "delivery": null
+  },
+  {
+    "id": "D32",
+    "units": {
+      "value": 4,
+      "quote": "Lote solicitado de 4 unidades"
+    },
+    "totalCents": null,
+    "delivery": {
+      "value": "2027-04-15",
+      "quote": "Entrega confirmada el 15/04/2027"
+    }
+  },
+  {
+    "id": "D33",
+    "units": {
+      "value": 40,
+      "quote": "por 40 piezas"
+    },
+    "totalCents": {
+      "value": 111000,
+      "quote": "Total MXN 1,110"
+    },
+    "delivery": {
+      "value": "2027-01-23",
+      "quote": "Entrega 23/01/2027"
+    }
+  },
+  {
+    "id": "D34",
+    "units": {
+      "value": 13,
+      "quote": "Order for 13 units"
+    },
+    "totalCents": {
+      "value": 93050,
+      "quote": "Grand total MXN 930.50 including shipping"
+    },
+    "delivery": {
+      "value": "2027-02-16",
+      "quote": "Deliver on 2027-02-16"
+    }
+  },
+  {
+    "id": "D35",
+    "units": {
+      "value": 50,
+      "quote": "Cantidad 50 piezas"
+    },
+    "totalCents": {
+      "value": 116000,
+      "quote": "Total MXN 1160"
+    },
+    "delivery": {
+      "value": "2027-07-12",
+      "quote": "Retiro confirmado el 12/07/2027"
+    }
+  },
+  {
+    "id": "D36",
+    "units": {
+      "value": 4,
+      "quote": "4 cajas de 25 piezas cada una"
+    },
+    "totalCents": {
+      "value": 290000,
+      "quote": "Total MXN 2900"
+    },
+    "delivery": {
+      "value": "2027-06-09",
+      "quote": "Entrega 09/06/2027"
+    }
+  },
+  {
+    "id": "D37",
+    "units": {
+      "value": 8,
+      "quote": "Son 8 paquetes"
+    },
+    "totalCents": {
+      "value": 31900,
+      "quote": "Total MXN 319"
+    },
+    "delivery": {
+      "value": "2027-01-22",
+      "quote": "entrega 2027-01-22"
+    }
+  },
+  {
+    "id": "D38",
+    "units": {
+      "value": 19,
+      "quote": "Pedido del cliente 19 piezas"
+    },
+    "totalCents": {
+      "value": 68000,
+      "quote": "Total MXN 680"
+    },
+    "delivery": null
+  },
+  {
+    "id": "D39",
+    "units": {
+      "value": 2,
+      "quote": "purchase quantity 2 units"
+    },
+    "totalCents": null,
+    "delivery": {
+      "value": "2027-01-03",
+      "quote": "Collection 2027-01-03"
+    }
+  },
+  {
+    "id": "D40",
+    "units": null,
+    "totalCents": {
+      "value": 69000,
+      "quote": "Total a pagar MXN 690"
+    },
+    "delivery": {
+      "value": "2027-01-28",
+      "quote": "Recoger el 28/01/2027"
+    }
+  },
+  {
+    "id": "D41",
+    "units": {
+      "value": 5,
+      "quote": "Pedido real 5 cajas"
+    },
+    "totalCents": {
+      "value": 30000,
+      "quote": "Total MXN 300"
+    },
+    "delivery": {
+      "value": "2027-02-04",
+      "quote": "Entrega el 04/02/2027"
+    }
+  },
+  {
+    "id": "D42",
+    "units": {
+      "value": 1,
+      "quote": "Solicitud de 1 pieza"
+    },
+    "totalCents": {
+      "value": 0,
+      "quote": "Total MXN 0 por garantía"
+    },
+    "delivery": {
+      "value": "2028-02-29",
+      "quote": "Retiro 29/02/2028"
+    }
+  },
+  {
+    "id": "D43",
+    "units": {
+      "value": 16,
+      "quote": "Deliver 16 units"
+    },
+    "totalCents": null,
+    "delivery": {
+      "value": "2027-08-31",
+      "quote": "Deliver 16 units on 2027-08-31"
+    }
+  },
+  {
+    "id": "D44",
+    "units": null,
+    "totalCents": {
+      "value": 8555,
+      "quote": "Total MXN 85.55"
+    },
+    "delivery": {
+      "value": "2027-11-01",
+      "quote": "Entrega confirmada el 01/11/2027"
+    }
+  },
+  {
+    "id": "D45",
+    "units": {
+      "value": 1500,
+      "quote": "para 1500 unidades"
+    },
+    "totalCents": {
+      "value": 103099999,
+      "quote": "El total es MXN 1,030,999.99"
+    },
+    "delivery": {
+      "value": "2027-12-31",
+      "quote": "Entrega confirmada el 2027-12-31"
+    }
+  },
+  {
+    "id": "D46",
+    "units": null,
+    "totalCents": {
+      "value": 6000,
+      "quote": "Total MXN 60"
+    },
+    "delivery": {
+      "value": "2027-04-30",
+      "quote": "Entrega 30/04/2027"
+    }
+  },
+  {
+    "id": "D47",
+    "units": {
+      "value": 32,
+      "quote": "La orden está vigente por 32 unidades"
+    },
+    "totalCents": {
+      "value": 85000,
+      "quote": "Total acordado MXN 850"
+    },
+    "delivery": null
+  },
+  {
+    "id": "D48",
+    "units": {
+      "value": 5,
+      "quote": "5 boxes"
+    },
+    "totalCents": {
+      "value": 41000,
+      "quote": "Total MXN 410.00"
+    },
+    "delivery": {
+      "value": "2027-10-09",
+      "quote": "Delivery 2027-10-09"
+    }
+  }
+]

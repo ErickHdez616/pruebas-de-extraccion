@@ -1,0 +1,338 @@
+[
+  {
+    "id": "D01",
+    "group": "simple",
+    "units": 24,
+    "totalCents": 125050,
+    "delivery": "2027-01-18"
+  },
+  {
+    "id": "D02",
+    "group": "simple",
+    "units": 8,
+    "totalCents": 31500,
+    "delivery": "2027-02-04"
+  },
+  {
+    "id": "D03",
+    "group": "simple",
+    "units": 60,
+    "totalCents": 340000,
+    "delivery": "2027-03-11"
+  },
+  {
+    "id": "D04",
+    "group": "simple",
+    "units": 2,
+    "totalCents": 8540,
+    "delivery": "2027-01-31"
+  },
+  {
+    "id": "D05",
+    "group": "simple",
+    "units": 12,
+    "totalCents": 0,
+    "delivery": "2027-06-09"
+  },
+  {
+    "id": "D06",
+    "group": "simple",
+    "units": 46,
+    "totalCents": 710990,
+    "delivery": "2027-05-02"
+  },
+  {
+    "id": "D07",
+    "group": "simple",
+    "units": 100,
+    "totalCents": 1000000,
+    "delivery": "2027-02-08"
+  },
+  {
+    "id": "D08",
+    "group": "simple",
+    "units": 1,
+    "totalCents": 95050,
+    "delivery": "2027-01-01"
+  },
+  {
+    "id": "D09",
+    "group": "missing",
+    "units": 75,
+    "totalCents": null,
+    "delivery": null
+  },
+  {
+    "id": "D10",
+    "group": "missing",
+    "units": null,
+    "totalCents": 54000,
+    "delivery": null
+  },
+  {
+    "id": "D11",
+    "group": "missing",
+    "units": null,
+    "totalCents": null,
+    "delivery": "2027-02-01"
+  },
+  {
+    "id": "D12",
+    "group": "missing",
+    "units": 10,
+    "totalCents": null,
+    "delivery": null
+  },
+  {
+    "id": "D13",
+    "group": "missing",
+    "units": null,
+    "totalCents": null,
+    "delivery": null
+  },
+  {
+    "id": "D14",
+    "group": "missing",
+    "units": null,
+    "totalCents": 29999,
+    "delivery": "2027-02-14"
+  },
+  {
+    "id": "D15",
+    "group": "missing",
+    "units": 3,
+    "totalCents": null,
+    "delivery": "2027-05-09"
+  },
+  {
+    "id": "D16",
+    "group": "missing",
+    "units": 15,
+    "totalCents": null,
+    "delivery": null
+  },
+  {
+    "id": "D17",
+    "group": "revision",
+    "units": 11,
+    "totalCents": 65000,
+    "delivery": "2027-01-14"
+  },
+  {
+    "id": "D18",
+    "group": "revision",
+    "units": 4,
+    "totalCents": 31875,
+    "delivery": "2027-04-15"
+  },
+  {
+    "id": "D19",
+    "group": "revision",
+    "units": 15,
+    "totalCents": 45800,
+    "delivery": "2027-02-05"
+  },
+  {
+    "id": "D20",
+    "group": "revision",
+    "units": 65,
+    "totalCents": 89000,
+    "delivery": null
+  },
+  {
+    "id": "D21",
+    "group": "revision",
+    "units": 7,
+    "totalCents": null,
+    "delivery": "2027-05-26"
+  },
+  {
+    "id": "D22",
+    "group": "revision",
+    "units": 12,
+    "totalCents": 76000,
+    "delivery": "2027-02-17"
+  },
+  {
+    "id": "D23",
+    "group": "revision",
+    "units": null,
+    "totalCents": null,
+    "delivery": null
+  },
+  {
+    "id": "D24",
+    "group": "revision",
+    "units": 6,
+    "totalCents": null,
+    "delivery": "2027-06-22"
+  },
+  {
+    "id": "D25",
+    "group": "uncertain",
+    "units": null,
+    "totalCents": null,
+    "delivery": null
+  },
+  {
+    "id": "D26",
+    "group": "uncertain",
+    "units": 8,
+    "totalCents": 57000,
+    "delivery": null
+  },
+  {
+    "id": "D27",
+    "group": "uncertain",
+    "units": 20,
+    "totalCents": null,
+    "delivery": null
+  },
+  {
+    "id": "D28",
+    "group": "uncertain",
+    "units": null,
+    "totalCents": null,
+    "delivery": "2027-01-21"
+  },
+  {
+    "id": "D29",
+    "group": "uncertain",
+    "units": 2,
+    "totalCents": null,
+    "delivery": null
+  },
+  {
+    "id": "D30",
+    "group": "uncertain",
+    "units": null,
+    "totalCents": 56750,
+    "delivery": null
+  },
+  {
+    "id": "D31",
+    "group": "uncertain",
+    "units": 11,
+    "totalCents": null,
+    "delivery": null
+  },
+  {
+    "id": "D32",
+    "group": "uncertain",
+    "units": 4,
+    "totalCents": null,
+    "delivery": "2027-04-15"
+  },
+  {
+    "id": "D33",
+    "group": "distractor",
+    "units": 40,
+    "totalCents": 111000,
+    "delivery": "2027-01-23"
+  },
+  {
+    "id": "D34",
+    "group": "distractor",
+    "units": 13,
+    "totalCents": 93050,
+    "delivery": "2027-02-16"
+  },
+  {
+    "id": "D35",
+    "group": "distractor",
+    "units": 50,
+    "totalCents": 116000,
+    "delivery": "2027-07-12"
+  },
+  {
+    "id": "D36",
+    "group": "distractor",
+    "units": 4,
+    "totalCents": 290000,
+    "delivery": "2027-06-09"
+  },
+  {
+    "id": "D37",
+    "group": "distractor",
+    "units": 8,
+    "totalCents": 31900,
+    "delivery": "2027-01-22"
+  },
+  {
+    "id": "D38",
+    "group": "distractor",
+    "units": 19,
+    "totalCents": 68000,
+    "delivery": null
+  },
+  {
+    "id": "D39",
+    "group": "distractor",
+    "units": 2,
+    "totalCents": null,
+    "delivery": "2027-01-03"
+  },
+  {
+    "id": "D40",
+    "group": "distractor",
+    "units": null,
+    "totalCents": 69000,
+    "delivery": "2027-01-28"
+  },
+  {
+    "id": "D41",
+    "group": "boundary",
+    "units": 5,
+    "totalCents": 30000,
+    "delivery": "2027-02-04"
+  },
+  {
+    "id": "D42",
+    "group": "boundary",
+    "units": 1,
+    "totalCents": 0,
+    "delivery": "2028-02-29"
+  },
+  {
+    "id": "D43",
+    "group": "boundary",
+    "units": 16,
+    "totalCents": null,
+    "delivery": "2027-08-31"
+  },
+  {
+    "id": "D44",
+    "group": "boundary",
+    "units": null,
+    "totalCents": 8555,
+    "delivery": "2027-11-01"
+  },
+  {
+    "id": "D45",
+    "group": "boundary",
+    "units": 1500,
+    "totalCents": 103099999,
+    "delivery": "2027-12-31"
+  },
+  {
+    "id": "D46",
+    "group": "boundary",
+    "units": null,
+    "totalCents": 6000,
+    "delivery": "2027-04-30"
+  },
+  {
+    "id": "D47",
+    "group": "boundary",
+    "units": 32,
+    "totalCents": 85000,
+    "delivery": null
+  },
+  {
+    "id": "D48",
+    "group": "boundary",
+    "units": 5,
+    "totalCents": 41000,
+    "delivery": "2027-10-09"
+  }
+]

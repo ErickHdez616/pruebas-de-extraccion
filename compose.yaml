@@ -1,0 +1,11 @@
+services:
+  evaluate:
+    build:
+      context: .
+    network_mode: none
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    command: ["--check", "data/challenge-assistant.json", "data/challenge.json", "data/challenge-reference.json"]

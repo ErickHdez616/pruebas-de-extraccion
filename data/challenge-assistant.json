@@ -1,0 +1,254 @@
+[
+  {
+    "id": "H01",
+    "units": {
+      "value": 14,
+      "quote": "corrige a 14 cajas"
+    },
+    "totalCents": {
+      "value": 140850,
+      "quote": "Total final MXN 1,408.50 con envío"
+    },
+    "delivery": {
+      "value": "2027-02-07",
+      "quote": "Entrega confirmada 07/02/2027"
+    }
+  },
+  {
+    "id": "H02",
+    "units": null,
+    "totalCents": {
+      "value": 43000,
+      "quote": "Quedó un total de 430 MXN"
+    },
+    "delivery": {
+      "value": "2027-03-19",
+      "quote": "Paso a recoger el 2027-03-19, ya quedó confirmado"
+    }
+  },
+  {
+    "id": "H03",
+    "units": {
+      "value": 2,
+      "quote": "2 paquetes de 40 piezas c/u"
+    },
+    "totalCents": null,
+    "delivery": {
+      "value": "2027-04-06",
+      "quote": "Confirmo que recojo el 6/4/2027"
+    }
+  },
+  {
+    "id": "H04",
+    "units": {
+      "value": 7,
+      "quote": "7 boxes please"
+    },
+    "totalCents": {
+      "value": 90050,
+      "quote": "The final total is MXN 900.5 with tax"
+    },
+    "delivery": null
+  },
+  {
+    "id": "H05",
+    "units": null,
+    "totalCents": null,
+    "delivery": {
+      "value": "2027-04-30",
+      "quote": "entrega el 30/04/2027 confirmada"
+    }
+  },
+  {
+    "id": "H06",
+    "units": null,
+    "totalCents": {
+      "value": 0,
+      "quote": "Reposición, total MXN 0"
+    },
+    "delivery": null
+  },
+  {
+    "id": "H07",
+    "units": {
+      "value": 1,
+      "quote": "Confirmo 1 caja de 18 piezas"
+    },
+    "totalCents": null,
+    "delivery": null
+  },
+  {
+    "id": "H08",
+    "units": null,
+    "totalCents": null,
+    "delivery": null
+  },
+  {
+    "id": "H09",
+    "units": {
+      "value": 4,
+      "quote": "Mejor deja 4 paquetes sin logo"
+    },
+    "totalCents": {
+      "value": 30705,
+      "quote": "el nuevo total es 307.05 MXN"
+    },
+    "delivery": null
+  },
+  {
+    "id": "H10",
+    "units": null,
+    "totalCents": {
+      "value": 100500,
+      "quote": "Con el descuento ya queda el total en MXN 1,005.0"
+    },
+    "delivery": null
+  },
+  {
+    "id": "H11",
+    "units": null,
+    "totalCents": {
+      "value": 56000,
+      "quote": "Final total confirmed at MXN 560 either way"
+    },
+    "delivery": {
+      "value": "2028-02-29",
+      "quote": "Delivery confirmed for 2028-02-29"
+    }
+  },
+  {
+    "id": "H12",
+    "units": null,
+    "totalCents": null,
+    "delivery": null
+  },
+  {
+    "id": "H13",
+    "units": {
+      "value": 1,
+      "quote": "Order 1 unit of the tall display"
+    },
+    "totalCents": {
+      "value": 126009,
+      "quote": "final total 1,260.09MXN"
+    },
+    "delivery": {
+      "value": "2027-11-09",
+      "quote": "Pickup confirmed on 09/11/2027"
+    }
+  },
+  {
+    "id": "H14",
+    "units": null,
+    "totalCents": null,
+    "delivery": {
+      "value": "2027-02-02",
+      "quote": "la entrega ya está confirmada para el 2027-02-02"
+    }
+  },
+  {
+    "id": "H15",
+    "units": {
+      "value": 18,
+      "quote": "Va, 18 unidades"
+    },
+    "totalCents": null,
+    "delivery": null
+  },
+  {
+    "id": "H16",
+    "units": {
+      "value": 5,
+      "quote": "el pedido real es de 5 cajas"
+    },
+    "totalCents": null,
+    "delivery": {
+      "value": "2027-12-01",
+      "quote": "Confirmado que entregan el 01/12/2027"
+    }
+  },
+  {
+    "id": "H17",
+    "units": null,
+    "totalCents": null,
+    "delivery": {
+      "value": "2027-06-23",
+      "quote": "Confirmed delivery 2027-06-23"
+    }
+  },
+  {
+    "id": "H18",
+    "units": {
+      "value": 9,
+      "quote": "Me anotas 9 piezas"
+    },
+    "totalCents": {
+      "value": 7501,
+      "quote": "El total definitivo es MXN75.01"
+    },
+    "delivery": {
+      "value": "2027-06-15",
+      "quote": "ya confirmaron la nueva recolección el 15/06/2027"
+    }
+  },
+  {
+    "id": "H19",
+    "units": {
+      "value": 1,
+      "quote": "queda solo 1 paquete de 6 unidades"
+    },
+    "totalCents": {
+      "value": 19999,
+      "quote": "Total final MXN 199.99"
+    },
+    "delivery": null
+  },
+  {
+    "id": "H20",
+    "units": {
+      "value": 13,
+      "quote": "OK, 13 units"
+    },
+    "totalCents": null,
+    "delivery": null
+  },
+  {
+    "id": "H21",
+    "units": {
+      "value": 24,
+      "quote": "Sí van las 24 cajas de tapas"
+    },
+    "totalCents": null,
+    "delivery": {
+      "value": "2027-10-03",
+      "quote": "Entrega confirmada el 2027-10-03"
+    }
+  },
+  {
+    "id": "H22",
+    "units": null,
+    "totalCents": {
+      "value": 64000,
+      "quote": "Total del servicio MXN 640"
+    },
+    "delivery": null
+  },
+  {
+    "id": "H23",
+    "units": null,
+    "totalCents": null,
+    "delivery": null
+  },
+  {
+    "id": "H24",
+    "units": null,
+    "totalCents": {
+      "value": 1002070,
+      "quote": "El total fijo del servicio sigue en MXN 10,020.70"
+    },
+    "delivery": {
+      "value": "2027-09-02",
+      "quote": "la entrega está confirmada para 2/9/2027"
+    }
+  }
+]

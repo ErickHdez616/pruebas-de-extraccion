@@ -1,0 +1,170 @@
+[
+  {
+    "id": "H01",
+    "group": "challenge",
+    "units": 14,
+    "totalCents": 140850,
+    "delivery": "2027-02-07"
+  },
+  {
+    "id": "H02",
+    "group": "challenge",
+    "units": null,
+    "totalCents": 43000,
+    "delivery": "2027-03-19"
+  },
+  {
+    "id": "H03",
+    "group": "challenge",
+    "units": 2,
+    "totalCents": null,
+    "delivery": "2027-04-06"
+  },
+  {
+    "id": "H04",
+    "group": "challenge",
+    "units": 7,
+    "totalCents": 90050,
+    "delivery": null
+  },
+  {
+    "id": "H05",
+    "group": "challenge",
+    "units": null,
+    "totalCents": null,
+    "delivery": "2027-04-30"
+  },
+  {
+    "id": "H06",
+    "group": "challenge",
+    "units": null,
+    "totalCents": 0,
+    "delivery": null
+  },
+  {
+    "id": "H07",
+    "group": "challenge",
+    "units": 1,
+    "totalCents": null,
+    "delivery": null
+  },
+  {
+    "id": "H08",
+    "group": "challenge",
+    "units": null,
+    "totalCents": null,
+    "delivery": null
+  },
+  {
+    "id": "H09",
+    "group": "challenge",
+    "units": 4,
+    "totalCents": 30705,
+    "delivery": null
+  },
+  {
+    "id": "H10",
+    "group": "challenge",
+    "units": null,
+    "totalCents": 100500,
+    "delivery": null
+  },
+  {
+    "id": "H11",
+    "group": "challenge",
+    "units": null,
+    "totalCents": 56000,
+    "delivery": "2028-02-29"
+  },
+  {
+    "id": "H12",
+    "group": "challenge",
+    "units": null,
+    "totalCents": null,
+    "delivery": null
+  },
+  {
+    "id": "H13",
+    "group": "challenge",
+    "units": 1,
+    "totalCents": 126009,
+    "delivery": "2027-11-09"
+  },
+  {
+    "id": "H14",
+    "group": "challenge",
+    "units": null,
+    "totalCents": null,
+    "delivery": "2027-02-02"
+  },
+  {
+    "id": "H15",
+    "group": "challenge",
+    "units": 18,
+    "totalCents": null,
+    "delivery": null
+  },
+  {
+    "id": "H16",
+    "group": "challenge",
+    "units": 5,
+    "totalCents": null,
+    "delivery": "2027-12-01"
+  },
+  {
+    "id": "H17",
+    "group": "challenge",
+    "units": null,
+    "totalCents": null,
+    "delivery": "2027-06-23"
+  },
+  {
+    "id": "H18",
+    "group": "challenge",
+    "units": 9,
+    "totalCents": 7501,
+    "delivery": "2027-06-15"
+  },
+  {
+    "id": "H19",
+    "group": "challenge",
+    "units": 1,
+    "totalCents": 19999,
+    "delivery": null
+  },
+  {
+    "id": "H20",
+    "group": "challenge",
+    "units": 13,
+    "totalCents": null,
+    "delivery": null
+  },
+  {
+    "id": "H21",
+    "group": "challenge",
+    "units": 24,
+    "totalCents": null,
+    "delivery": "2027-10-03"
+  },
+  {
+    "id": "H22",
+    "group": "challenge",
+    "units": null,
+    "totalCents": 64000,
+    "delivery": null
+  },
+  {
+    "id": "H23",
+    "group": "challenge",
+    "units": null,
+    "totalCents": null,
+    "delivery": null
+  },
+  {
+    "id": "H24",
+    "group": "challenge",
+    "units": null,
+    "totalCents": 1002070,
+    "delivery": "2027-09-02"
+  }
+]
