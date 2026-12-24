@@ -32,9 +32,13 @@ export function validValue(field: Field, value: unknown): value is Scalar {
 }
 
 const money = String.raw`(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d{1,2})?`;
+// A finite list for verifying evidence, not a list of all quantities allowed by the protocol.
+const quantityNoun = String.raw`(?:piezas?|unidad(?:es)?|cajas?|paquetes?|playeras?|frascos?|pieces?|units?|box(?:es)?|packages?|shirts?|jars?)`;
 function pattern(field: Field): RegExp {
   if (field === "units") {
-    return /(?<![\w.,/+\-])(\d+)\s*(?:piezas?|unidad(?:es)?|cajas?|paquetes?|units?|pieces?|box(?:es)?|packages?)\b/giu;
+    return new RegExp(
+      String.raw`(?<![\p{L}\p{M}\p{N}\p{Pd}_.,/+\u2212])(\d+)\s*${quantityNoun}(?![\p{L}\p{M}\p{N}_])`, "giu"
+    );
   }
   if (field === "totalCents") {
     return new RegExp(String.raw`\bMXN\s*(${money})(?!\w|[.,]\d)|(?<![\w.,/+\-])(${money})\s*MXN\b`, "giu");

@@ -58,7 +58,8 @@ export function evaluate(source: unknown, labels: unknown, model: unknown) {
     if (!ref || !result) throw new Error("Record IDs disagree at " + id);
     for (const field of fields) {
       if (ref[field] !== null && !mentions(text, field).some(v => v.value === ref[field])) {
-        throw new Error(`Unverifiable reference ${id} / ${field}`);
+        const hint = field === "units" ? ". Check the integer and supported nouns in TUTORIAL.md." : "";
+        throw new Error(`Unverifiable reference ${id} / ${field}${hint}`);
       }
     }
     return { id, text, group: ref.group, cells: fields.map(f => classify(f, text, ref[f], result[f])) };

@@ -1,7 +1,7 @@
 import { readFileSync, writeFileSync, statSync } from "node:fs";
 import { firstMention } from "./extract.js";
 import { orders, predictions, references } from "./validate.js";
-import { stress } from "./stress.js";
+import { contrast, stress } from "./stress.js";
 import { evaluate } from "./score.js";
 
 function read(file: string): unknown {
@@ -11,6 +11,19 @@ function read(file: string): unknown {
 }
 
 function run(args: string[]): number {
+  if (args.length === 1 && args[0] === "--contrast") {
+    const compare = (set: "core" | "challenge", losses: number) => {
+      const prefix = set === "core" ? "" : "challenge-";
+      return contrast(
+        orders(read(set === "core" ? "data/orders.json" : "data/challenge.json")),
+        references(read(`data/${prefix}reference.json`)),
+        predictions(read(`data/${prefix}assistant.json`)),
+        losses
+      );
+    };
+    console.log(JSON.stringify({ core: compare("core", 5), challenge: compare("challenge", 2) }, null, 2));
+    return 0;
+  }
   if (args.length === 1 && args[0] === "--demo") {
     const docs = orders(read("data/orders.json"));
     const ref = read("data/reference.json");
@@ -44,7 +57,7 @@ function run(args: string[]): number {
     console.log(JSON.stringify({ ...score, review }, null, 2));
     return result.pass ? 0 : 1;
   }
-  console.error("Usage: node dist/cli.js --demo | --check predictions.json [orders.json reference.json]");
+  console.error("Usage: node dist/cli.js --demo | --contrast | --check predictions.json [orders.json reference.json]");
   return 2;
 }
 
