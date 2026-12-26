@@ -1,6 +1,6 @@
 # Diagnose one incorrect total in five minutes
 
-You are reviewing a change to an order assistant. It reports a valid amount but sometimes picks a deposit. The goal is to reproduce the mistake, explain why it matters and give the contributor a test.
+You are reviewing a change to an order assistant. It reports a valid amount but sometimes picks a deposit. The goal is to reproduce the mistake, explain why it matters and give the contributor a way to verify the fix.
 
 ## 1. Establish a clean run
 
@@ -26,7 +26,7 @@ node dist/cli.js --contrast
 
 Look at `core.firstMentionClaims`. All 38 incorrect first matches have `grounded` evidence, including the D33 deposit. The labels flag 18 wrong values and 20 claims where a blank was expected. In `challenge` those counts are 8 and 29. The command substitutes each incorrect claim in a separate copy of the saved result, matched by order ID. It prints aggregates without rewriting the inspector.
 
-To see the exact error code for D33, run the following snippet from a POSIX shell. It writes only a temporary test file.
+To see the exact error code for D33, run the following snippet from a POSIX shell. It writes only a temporary file.
 
 ```sh
 CASE_DIR="$(mktemp -d)"
@@ -58,15 +58,15 @@ Both runs retain 96 of 101 answerable fields. The first passes with 46 complete 
 
 **Title** · A deposit overrides the final total when both are present.
 
-**Reproduction** · Run the D33 example above. The candidate reports 50000 cents. The reference is 111000. The evidence points to an advance.
+**Reproduction** · Run the D33 command above. The candidate reports 50000 cents. The reference is 111000. The evidence points to an advance.
 
 **Impact** · A downstream quote would understate the order. Hold the record for review and do not act on the value.
 
-**Acceptance check** · The extractor must select the explicit final amount. If only an advance is present, the total must be null. Add a test for both cases.
+**Acceptance check** · The extractor must select the explicit final amount. If only an advance is present, the total must be null. Add an assertion for both cases.
 
 ## 4. Check the integration boundary
 
-The scoring API accepts arrays and joins them by record ID, even if the caller changes the order. Here is a minimal example after the build.
+The scoring API accepts arrays and joins them by record ID, even if the caller changes the order. Here is a minimal call after the build.
 
 ```js
 import { evaluate } from "./dist/score.js";
@@ -82,7 +82,7 @@ const { summary, pass } = evaluate(docs, gold, output);
 console.log(summary.hits, summary.trueNulls, pass); // 2 1 true
 ```
 
-To replay first matches on a small labeled set, import `contrast` from `./dist/stress.js` and call `contrast(docs, gold, output)`. The starting output must match every label. A fourth argument sets the number of omissions for the two placement tests. Supply it only if you have at least that many orders with all three fields populated.
+To replay first matches on a small labeled set, import `contrast` from `./dist/stress.js` and call `contrast(docs, gold, output)`. The starting output must match every label. A fourth argument sets the number of omissions for the two placement checks. Supply it only if you have at least that many orders with all three fields populated.
 
 ### Which quantities can the checker verify?
 
@@ -93,9 +93,9 @@ The saved [extraction protocol](protocol.md) describes the meaning of a quantity
 | Spanish | pieza, unidad, caja, paquete, playera, frasco |
 | English | piece, unit, box, package, shirt, jar |
 
-For example, try `Solicitamos 8 playeras.` in the integration example. Set `units` to 8 in the reference, use the whole sentence as the quote for the value 8, and set both other fields to `null` in the reference and output. This works for `8 frascos` too. In `4 cajas de 25 frascos`, both numbers have evidence. The protocol picks the four outer boxes.
+Use `Solicitamos 8 playeras.` in the integration snippet. Set `units` to 8 in the reference, use the whole sentence as the quote for the value 8, and set both other fields to `null` in the reference and output. This works for `8 frascos` too. In `4 cajas de 25 frascos`, both numbers have evidence. The protocol picks the four outer boxes.
 
-A label of 8 for `Solicitamos 8 lámparas.` produces `Unverifiable reference` and exit code 2 with `--check`. A reviewer should verify the label, add the required form to `quantityNoun` in [the parser](src/extract.ts) and [test](test/contrast.test.mjs) both an accepted example and a misleading fragment. Keep a valid reference intact while extending support. Recheck both frozen sets before scoring the new batch.
+A label of 8 for `Solicitamos 8 lámparas.` produces `Unverifiable reference` and exit code 2 with `--check`. A reviewer should verify the label, add the required form to `quantityNoun` in [the parser](src/extract.ts) and [check](test/contrast.test.mjs) both an valid phrase and a misleading fragment. Keep a valid reference intact while extending support. Recheck both frozen sets before scoring the new batch.
 
 ## Optional container recipe
 
@@ -109,4 +109,4 @@ The included Compose service builds the TypeScript checker and runs a single off
 | Invalid row | Three exact keys per output plus the ID. Non-null claims need a typed value and quote. | Compare the failing row with `protocol.md`. |
 | Unverifiable reference | The checker cannot verify the reference format. | Check the label and [quantity vocabulary](#which-quantities-can-the-checker-verify) before scoring. |
 | Unexpectedly high score | Check the number of answerable fields, abstentions and complete orders. | Examine one false claim and one omission separately. |
-| Empty inspector | Does `docs/results.js` exist after the build? | Run `npm run demo` and reload the page. |
+| Empty inspector | Does `docs/results.js` exist after the build? | Run `npm run report` and reload the page. |

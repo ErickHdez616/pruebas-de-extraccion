@@ -2,44 +2,93 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Order extraction · Evaluation lab</title>
+<title>Order extraction · Field review</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Compare a first-match parser with two frozen, blind AI passes on bilingual order notes. Inspect every claim, quote and abstention.">
+<meta name="description" content="Quantity, total and delivery date from 72 order notes. Trace each extracted value to its source.">
 <link rel="stylesheet" href="style.css">
 <script defer src="results.js"></script>
 <script defer src="inspector.js"></script>
 </head>
 <body>
 <main>
-<header><strong>EH <b>/</b> EVALUATION LAB</strong><a href="https://github.com/ErickHdez616/pruebas-de-extraccion" rel="noreferrer">Source, setup and tests ↗</a></header>
-<div class="top"><div><h1>Is this order reliable?</h1>
-<p>Compare two extraction methods on synthetic English and Spanish requests.</p></div>
-<div class="switch" aria-label="Test set" role="group"><button aria-pressed="false" id="mainSet">Core · 48</button><button aria-pressed="true" id="hardSet">Challenge · 24</button></div></div>
+<header><strong><svg width="27" height="27" viewBox="0 0 28 28" fill="currentColor" aria-hidden="true"><path d="M0 3H20V8H0ZM0 12H14V17H0ZM0 21H10V26H0Z"/><path fill="none" stroke="currentColor" stroke-width="2.7" d="m16 20 4 4 7-12"/></svg>Field review</strong><nav><a href="#audit">72 notes</a><a href="https://github.com/ErickHdez616/pruebas-de-extraccion" rel="noreferrer">Source</a></nav></header>
+<section class="corrector" aria-labelledby="intake">
+<div class="proof-stage">
+<svg class="redline" role="img" viewBox="0 0 770 740" aria-labelledby="numbering">
+<title id="numbering">Order H01. Sixteen boxes, corrected to fourteen.</title>
+<defs>
+<pattern width="5" height="6" id="toner" patternUnits="userSpaceOnUse" patternTransform="rotate(-15)"><path d="M0 2h5" stroke="#a8a1c3" stroke-width=".76" opacity=".27"/></pattern>
+<pattern width="13" height="12" id="blackmail" patternUnits="userSpaceOnUse"><circle cx="4" cy="5" r="2" fill="#211442" /></pattern>
+<linearGradient id="paperLight" x1="0" y1="0" x2=".82" y2=".92"><stop stop-color="#ffffff"/><stop offset=".51" stop-color="#f1f1f9"/><stop offset=".56" stop-color="#ffffff"/><stop offset="1" stop-color="#ecedf5"/></linearGradient>
+<clipPath id="cut"><path d="M45 65H482l74 67v462H45Z"/></clipPath>
+</defs>
+<g transform="rotate(-8 340 361)">
+<g fill="#242038" opacity=".12"><rect x="77" y="96" width="509" height="545"/><rect x="64" y="95" width="520" height="537"/></g>
+<path d="m62 80 504-4 6 540-504 8z" fill="#9795ae"/>
+<path d="m55 73 505-1 4 537-506 5z" fill="#c0bdcf"/>
+<g clip-path="url(#cut)">
+<rect x="45" y="65" width="511" height="531" fill="url(#paperLight)"/>
+<rect x="45" y="65" width="511" height="531" fill="url(#toner)"/>
+<path d="M85 149h432M85 529h432" fill="none" stroke="#191532" stroke-width="2.5"/>
+<g fill="#1a1539">
+ <path d="M85 107h23v23H85Zm30 0h23v23h-23Zm30 0h23v23h-23Z"/>
+ <rect x="85" y="548" width="101" height="25" fill="url(#blackmail)"/>
+ <path d="M424 547v24m6-24v24m5-24v24m9-24v24m17-24v24m9-24v24m5-24v24m5-24v24m8-24v24m9-24v24m5-24v24m6-24v24m6-24v24" stroke="#211442" stroke-width="3.5"/>
+ <path d="M449 547v24m8-24v24m27-24v24" stroke="#211442" stroke-width="5.5"/>
+ <text x="189" y="128" font-family="inherit" font-weight="700" font-size="26">H01</text>
+ <text x="444" y="128" text-anchor="end" font-size="22" font-weight="650">QTY.</text>
+ <path d="M87 235Q138 234 151 176H244V491H135V308H87Z"/>
+ <path fill-rule="evenodd" d="M504 265H403Q402 240 385 240Q360 240 360 308Q379 286 418 286Q507 286 507 387Q507 501 387 501Q259 501 259 343Q259 169 391 169Q493 169 504 265ZM384 355Q363 355 363 395Q363 433 384 433Q405 433 405 395Q405 355 384 355Z"/>
+</g>
+<path d="M468 65l12 85 81-10" fill="#8a879e" opacity=".36"/><path d="M482 65v67h74Z" fill="#d3d2e7"/>
+</g>
+<g fill="none" stroke="#ef361c" stroke-width="20" class="strike" stroke-linecap="round" stroke-linejoin="round">
+ <path pathLength="1" d="M54 435Q220 371 550 221Q475 277 104 417Q183 368 523 229"/>
+ <path pathLength="1" d="M99 434Q453 296 575 221" stroke-width="5"/>
+</g>
+</g>
+<g class="pencil" stroke="#ff3c16" fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <path pathLength="1" stroke-width="30" d="M423 510Q462 481 509 432Q489 543 465 638M658 406Q594 467 534 562Q618 530 741 502M695 444Q670 493 645 624"/>
+ <path pathLength="1" stroke-width="5" d="M424 492L517 414Q506 518 475 626M648 400Q569 491 526 547M685 435Q657 486 628 628"/>
+ <path pathLength="1" stroke-width="10" d="M393 697Q505 649 737 609Q547 659 467 693"/>
+</g>
+</svg>
+</div>
+<div class="headline">
+<h1 id="intake">How many <br>boxes?</h1>
+<div class="clipping"><q id="excerpt" lang="es"></q></div>
+<div class="claim"><button type="button" id="catch"><svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg><span>Check the wording</span></button></div>
+<p id="interpret" aria-live="polite"></p>
+</div>
+</section>
+<div class="audit" id="audit"><div class="top"><div><h2 class="sectionTitle">Order extraction</h2>
+<p>Quantity, total and delivery date across 72 notes in English and Spanish.</p></div>
+<div class="switch" aria-label="Record set" role="group"><button aria-pressed="false" id="mainSet">Core · 48</button><button aria-pressed="true" id="hardSet">Challenge · 24</button></div></div>
 <section class="scores" id="scores" aria-label="Evaluation summary"></section>
 <div class="workspace">
 <aside>
-<div class="hrow"><h2>Inspect a record</h2><span id="counter"></span></div>
-<label>Which cases?
+<div class="hrow"><h2>Order notes</h2><span id="counter"></span></div>
+<label>Filter by
 <select id="records"><option value="diff">Different results</option><option value="all">All records</option><option value="null">At least one expected blank</option><option value="money">Incorrect baseline total</option></select>
 </label>
-<div id="docList"></div>
-<p>Choose a record to see the literal evidence. The model output was saved before scoring.</p>
+<div id="docList" aria-label="Order number"></div>
+<p>I saved the AI readings before comparing them with my reference values.</p>
 </aside>
 <article aria-labelledby="sample">
-<h2 id="sample"></h2>
+<div class="hrow"><h2 id="sample" tabindex="-1"></h2><button type="button" id="clear" hidden>Clear highlight</button></div>
 <blockquote id="quote"></blockquote>
 <div class="tablebox">
 <table><thead><tr><th>Field</th><th>Reference</th><th>First match</th><th>AI pass</th></tr></thead>
 <tbody id="cells"></tbody></table></div>
-<p id="readout" role="status"></p>
+<p id="readout" role="status"></p><button type="button" class="return">Back to orders</button>
 </article>
 </div>
 <section class="faults">
-<div><h2>What happens if one field changes?</h2>
-<p>With reference labels, each fabricated value failed. None had literal support. A single omission could pass the batch threshold and still needs review.</p></div>
-<div><strong id="unsafe"></strong><small>Fabricated claims blocked</small></div>
+<div><h2>One field at a time</h2>
+<p>I replaced one answer, scored the batch and restored the original. The gate caught every unsupported figure. A missing answer could still pass.</p></div>
+<div><strong id="unsafe"></strong><small>Unsupported values blocked</small></div>
 <div><strong id="missing"></strong><small>Omissions blocked</small></div>
 </section>
-<footer>Static replay · No uploads or network calls for inference. Synthetic labels and inputs were AI-assisted. These results cannot predict production accuracy.</footer>
-</main>
+<footer>I wrote and labeled these orders with AI assistance. Scores describe this collection only. Each batch has its own denominator.<br>Erick Hernández · <a href="https://github.com/ErickHdez616/pruebas-de-extraccion/blob/main/protocol.md" rel="noreferrer">Reading rules ↗</a></footer>
+</div></main>
 </body></html>

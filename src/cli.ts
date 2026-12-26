@@ -24,7 +24,7 @@ function run(args: string[]): number {
     console.log(JSON.stringify({ core: compare("core", 5), challenge: compare("challenge", 2) }, null, 2));
     return 0;
   }
-  if (args.length === 1 && args[0] === "--demo") {
+  if (args.length === 1 && args[0] === "--report") {
     const docs = orders(read("data/orders.json"));
     const ref = read("data/reference.json");
     const baseline = evaluate(docs, ref, docs.map(firstMention));
@@ -57,7 +57,7 @@ function run(args: string[]): number {
     console.log(JSON.stringify({ ...score, review }, null, 2));
     return result.pass ? 0 : 1;
   }
-  console.error("Usage: node dist/cli.js --demo | --contrast | --check predictions.json [orders.json reference.json]");
+  console.error("Usage: node dist/cli.js --report | --contrast | --check predictions.json [orders.json reference.json]");
   return 2;
 }
 
